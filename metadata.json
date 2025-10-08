@@ -1,0 +1,5 @@
+{
+  "name": "GeoNavigator AI",
+  "description": "An intelligent map tool that allows you to search for locations and get AI-generated directions. It uses Gemini to interpret your search queries and provides a visual representation of the location and route on an interactive map.",
+  "requestFramePermissions": []
+}
